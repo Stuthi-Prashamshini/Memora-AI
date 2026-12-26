@@ -1,4 +1,3 @@
-
 # 🧠 MEMORA AI
 
 ### Play. Match. Learn. 🚀
@@ -170,4 +169,3 @@ Built with curiosity, creativity and a little help from AI. 💜
 \<p align="center">
 &#x20; ⭐ If you find this project interesting, consider giving it a star!
 \</p>
-
